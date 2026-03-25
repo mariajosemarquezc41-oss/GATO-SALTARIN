@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>¡Gatito Saltarín!</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="gameContainer">
+  <div id="titleScreen">
+    <div class="cat-preview">🐱</div>
+    <div class="title-art">¡GATITO<br>SALTARÍN!</div>
+    <div class="subtitle">
+      4 NIVELES · PIXEL ART<br>
+      ESQUIVA OBSTÁCULOS<br>
+      ¡LLEGA A LA META!
+    </div>
+    <div class="blink">► PRESIONA ESPACIO PARA JUGAR ◄</div>
+    <div style="font-size:8px;color:#888;margin-top:8px;">SALTAR: ESPACIO | PAUSA: P</div>
+  </div>
+
+  <canvas id="gameCanvas" width="800" height="300"></canvas>
+
+  <div id="hud">
+    <div class="hud-item">PUNTOS: <span id="scoreDisplay">0</span></div>
+    <div class="hud-item">NIVEL: <span id="levelDisplay">1</span></div>
+    <div class="hud-item">MEJOR: <span id="bestDisplay">0</span></div>
+    <div class="hud-item">VIDAS: <span id="livesDisplay">❤️❤️❤️</span></div>
+  </div>
+
+  <div id="gameOverScreen">
+    <div class="go-title">¡GAME OVER!</div>
+    <div class="score-display">
+      PUNTUACIÓN: <span id="finalScore">0</span><br>
+      MEJOR PUNTUACIÓN: <span id="finalBest">0</span>
+    </div>
+    <button class="restart-btn" id="restartBtn">► REINTENTAR</button>
+  </div>
+
+  <div id="winScreen">
+    <div class="win-title">🎉 ¡GANASTE! 🎉</div>
+    <div class="score-display">
+      ¡EL GATITO LLEGÓ A CASA!<br><br>
+      PUNTUACIÓN FINAL: <span id="winScore">0</span>
+    </div>
+    <button class="restart-btn" id="winRestartBtn">► JUGAR DE NUEVO</button>
+  </div>
+
+  <div id="levelBanner"></div>
+
+  <div id="touchBtn">
+    <button class="touch-btn-inner" id="jumpTouchBtn">⬆ SALTAR</button>
+  </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
